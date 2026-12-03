@@ -61,7 +61,7 @@ The long-term wish is that it holds everything they have said about their games.
   (technique guides, developer interviews, breakdowns) and look for still pictures such as photo sequences,
   where tools can open images. Save a study note. State what was actually read or seen; never claim to have
   watched a video. Make an original version; copy no assets, characters, names or levels.
-- The owner dislikes screen recording, and the Chrome extension is blocked for them. Do not depend on either.
+- The owner dislikes screen recording. Do not depend on it.
 - Connection: read the brain for game work, via an instruction in each game's `CLAUDE.md`. No API key.
 
 - Harsh critic (asked for by the owner: be a harsh critic, and fix it if it doesn't look good).
