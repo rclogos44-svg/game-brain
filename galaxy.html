@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOVA · game brain</title>
+<style>
+html,body{margin:0;height:100%;background:#000;color:#fff;font-family:Inter,system-ui,sans-serif;font-weight:300;overflow:hidden}
+#stage{position:fixed;inset:0}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+#top{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px 28px;pointer-events:none}
+#logo{font-size:11px;letter-spacing:8px}
+#count{font-size:12px;letter-spacing:1px;color:#a6a6a6}
+#panel{position:fixed;left:28px;right:28px;bottom:24px;max-width:640px;border-bottom:1px solid rgba(255,255,255,.4);padding:10px 0;background:linear-gradient(transparent,rgba(0,0,0,.75) 30%)}
+#meta{font-size:11px;letter-spacing:2px;color:#a6a6a6;text-transform:uppercase;min-height:14px}
+#text{font-size:17px;line-height:1.5;margin-top:4px}
+#tip{position:fixed;pointer-events:none;font-size:12px;padding:4px 8px;background:rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.25);border-radius:6px;display:none;max-width:260px}
+#legend{position:fixed;right:28px;bottom:28px;font-size:11px;color:#a6a6a6;text-align:right;line-height:1.8}
+@media (max-width:700px){#legend{display:none}}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="hole"></canvas><canvas id="stars" aria-label="Your game ideas orbiting a black hole"></canvas></div>
+<div id="top"><div id="logo">NOVA</div><div id="count"></div></div>
+<div id="tip"></div>
+<div id="panel" aria-live="polite"><div id="meta"></div><div id="text">Tap a star to read the idea</div></div>
+<div id="legend">bright star · your words<br>faint star · Claude's suggestion</div>
+<script>
+const IDEAS = [{"date": "2026-12-02", "kind": "owner", "text": "Claude often makes bad, blobby designs. They should be more realistic and have more detail.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "Art and animations bother me most in my games. Occasional weird random terrain generation bothers me less.", "page": "Taste"}, {"date": "2026-12-02", "kind": "suggestion", "text": "Some styles may need their own rule: Feather Hunter's Slime Rancher look is meant to be rounder, so \"more detail\" there may differ from \"realistic\" on the bike and rider. Ask me.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "Be a harsh critic, and if it doesn't look good, fix it.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "Double-check all your work, make sure nothing is out of place, and playtest everything.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "Research real life and other games when I ask for something \"like\" them: written sources and still pictures.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "I find screen recording tedious. Don't depend on me recording videos.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "I can't install Blender because of restrictions. Handle that on your side.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "The Claude in Chrome extension is blocked for me.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "I want my advice saved into this brain.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "Study other games and borrow what works without outright copying.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "Mentioned Descenders as an example of bike animations to learn from.", "page": "Taste"}, {"date": "2026-12-02", "kind": "owner", "text": "A 3D biking game made in Godot with Claude Code.", "page": "Biking game"}, {"date": "2026-12-02", "kind": "owner", "text": "It will use my [[game-engine]].", "page": "Biking game"}, {"date": "2026-12-01", "kind": "owner", "text": "Godot 4.4.1, 3D, exported to the web, so models must stay light. (from the engine plan)", "page": "Biking game"}, {"date": "2026-12-02", "kind": "owner", "text": "Mentioned Descenders as an example for the bike animations.", "page": "Biking game"}, {"date": "2026-12-01", "kind": "owner", "text": "First engine proof: wheels spin with speed, pedals turn, feet stay on pedals, rider leans into turns.", "page": "Biking game"}, {"date": "2026-12-02", "kind": "owner", "text": "I can't install Blender. Any Blender use happens on Claude's side.", "page": "Biking game"}, {"date": "2026-10-27", "kind": "owner", "text": "A colorful 3D browser bird-collecting adventure.", "page": "Feather Hunter"}, {"date": "2026-10-27", "kind": "owner", "text": "Slime Rancher look.", "page": "Feather Hunter"}, {"date": "2026-10-27", "kind": "owner", "text": "Rarity and progression like Roblox Fisch.", "page": "Feather Hunter"}, {"date": "2026-10-27", "kind": "owner", "text": "Birds are captured with harmless blowpipes and slingshots.", "page": "Feather Hunter"}, {"date": "2026-12-02", "kind": "owner", "text": "Will use my [[game-engine]].", "page": "Feather Hunter"}, {"date": "2026-10-22", "kind": "owner", "text": "A 2D combat game inspired by Street Fighter and Super Smash Bros.", "page": "Fighting game"}, {"date": "2026-10-22", "kind": "owner", "text": "Anime effects.", "page": "Fighting game"}, {"date": "2026-10-22", "kind": "owner", "text": "Balanced but different fighting styles.", "page": "Fighting game"}, {"date": "2026-10-22", "kind": "owner", "text": "A browser game, so no motion-input controls.", "page": "Fighting game"}, {"date": "2026-12-02", "kind": "owner", "text": "Will use my [[game-engine]].", "page": "Fighting game"}, {"date": "2026-12-02", "kind": "owner", "text": "A Unity-like engine made for Claude to use, for all my current and future games.", "page": "Game engine"}, {"date": "2026-12-02", "kind": "owner", "text": "It should help Claude make better models and animations with little work from me.", "page": "Game engine"}, {"date": "2026-12-02", "kind": "owner", "text": "Claude can study other games and borrow from them without outright copying.", "page": "Game engine"}, {"date": "2026-12-02", "kind": "owner", "text": "Chose a model builder where Claude reviews its own results.", "page": "Game engine"}, {"date": "2026-12-02", "kind": "owner", "text": "Designs should be more realistic and detailed. This replaces the engine plan's", "page": "Game engine"}, {"date": "2026-12-02", "kind": "suggestion", "text": "Build the \"photo booth\" (render a model from several angles) next.", "page": "Game engine"}];
+const H=document.getElementById('hole'),S=document.getElementById('stars'),X=S.getContext('2d');
+const G=H.getContext('webgl'),tip=document.getElementById('tip'),meta=document.getElementById('meta'),text=document.getElementById('text');
+document.getElementById('count').textContent=IDEAS.length+' ideas';
+const FS=`precision highp float;uniform float T;uniform vec2 R;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float no(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+void main(){float sc=max(min(R.x,R.y*1.5)*.5,min(R.x*.8,R.y*.45));vec2 u=(gl_FragCoord.xy-R*.5)/sc;float c=cos(.2),s=sin(.2);u=mat2(c,s,-s,c)*u;
+vec3 p=vec3(0,2.3,-24),f=normalize(-p),r=vec3(1,0,0),up=cross(f,r),d=normalize(f+(u.x*r+u.y*up)*.56);
+vec3 L=cross(p,d);float h2=dot(L,L);vec3 col=vec3(0);float al=0.;bool hit=false;
+for(int i=0;i<260;i++){float Rr=length(p);if(Rr<1.){hit=true;break;}if(Rr>40.&&dot(p,d)>0.)break;
+float dt=clamp(.07*(Rr-.6),.03,1.2);vec3 o=p;d+=-1.5*h2*p/pow(Rr,5.)*dt;p+=d*dt;
+if(o.y*p.y<0.){vec3 q=mix(o,p,o.y/(o.y-p.y));float k=length(q.xz);if(k>2.6&&k<12.){
+float a=atan(q.z,q.x)+T*5./pow(k,1.5);vec2 w=vec2(cos(a),sin(a));
+float n=.5*no(vec2(k*3.5,0)+w*1.5)+.3*no(vec2(k*9.,5)+w*3.)+.2*no(w*9.+k*2.);
+float e=smoothstep(2.6,3.1,k)*(1.-smoothstep(6.,12.,k));
+float v=sqrt(.5/(k-1.));vec3 vel=v*normalize(vec3(-q.z,0,q.x));
+float dop=pow(sqrt(1.-v*v)/(1.+dot(vel,normalize(d))),3.)*sqrt(1.-1./k);
+float I=e*(.25+1.7*n*n)*pow(3./k,1.6)*dop*2.6;
+vec3 tint=mix(vec3(.82,.76,.7),vec3(1.,.98,.95),clamp(I,0.,1.));
+col+=(1.-al)*tint*I;al+=(1.-al)*clamp(e*(.35+n),0.,.95);}}}
+if(!hit){vec3 n=normalize(d);vec2 g=vec2(atan(n.x,n.z),asin(n.y))*90.;float st=h(floor(g));if(st>.985)col+=(1.-al)*vec3(smoothstep(.4,0.,length(fract(g)-.5))*(st-.985)*60.);}
+col=1.-exp(-col*1.25);gl_FragColor=vec4(col,1);}`;
+let UT,UR;
+if(G){const P=G.createProgram();[[G.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0,1);}'],[G.FRAGMENT_SHADER,FS]].forEach(([t,c])=>{const q=G.createShader(t);G.shaderSource(q,c);G.compileShader(q);G.attachShader(P,q)});
+G.linkProgram(P);G.useProgram(P);G.bindBuffer(G.ARRAY_BUFFER,G.createBuffer());G.bufferData(G.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),G.STATIC_DRAW);
+G.enableVertexAttribArray(0);G.vertexAttribPointer(0,2,G.FLOAT,false,0,0);UT=G.getUniformLocation(P,'T');UR=G.getUniformLocation(P,'R')}
+let W=0,Hh=0,dpr=1;
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;Hh=innerHeight;
+const q=Math.min(1,900/Math.max(W,Hh));H.width=Math.round(W*q*dpr);H.height=Math.round(Hh*q*dpr);S.width=W*dpr;S.height=Hh*dpr;
+if(G)G.viewport(0,0,H.width,H.height)}
+addEventListener('resize',size);size();
+function hash(s){let x=0;for(const ch of s)x=(x*31+ch.charCodeAt(0))|0;return Math.abs(x)}
+const orbits=IDEAS.map((d,i)=>{const k=hash(d.text);return{r:1.25+(k%1000)/1000*1.15,a0:i*2.39996+(k%97)/30,tilt:((k>>4)%5-2)*.07,squash:.26+((k>>7)%5)*.02}});
+let sel=-1,hover=-1,t=0,last=0,pts=[];const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function scale(){return Math.max(Math.min(W,Hh*1.5)*.5,Math.min(W*.8,Hh*.45))}
+function pos(o,a){const sc=scale()*.42,x=o.r*sc*Math.cos(a),y=o.r*sc*o.squash*Math.sin(a)+x*o.tilt,c=Math.cos(-.2),s=Math.sin(-.2);return[W/2+x*c-y*s,Hh/2+x*s+y*c]}
+function frame(now){t+=still||!last?0:Math.min(now-last,50)/1000;last=now;
+if(G){G.uniform1f(UT,t);G.uniform2f(UR,H.width,H.height);G.drawArrays(G.TRIANGLES,0,3)}
+X.setTransform(dpr,0,0,dpr,0,0);X.clearRect(0,0,W,Hh);
+const holeR=scale()*.17;
+pts=orbits.map((o,i)=>{const a=o.a0+t*.35/Math.pow(o.r,1.5),[x,y]=pos(o,a);return{x,y,a,o,i,hide:Math.sin(a)<0&&Math.hypot(x-W/2,y-Hh/2)<holeR}});
+pts.forEach(p=>{if(p.hide)return;const d=IDEAS[p.i],own=d.kind==='owner',big=p.i===sel||p.i===hover,r=(own?10:7)*(big?1.7:1);
+X.strokeStyle=own?'rgba(255,255,255,.3)':'rgba(255,255,255,.14)';X.lineWidth=1;X.beginPath();for(let k=0;k<16;k++){const q=pos(p.o,p.a-k*.02);X.lineTo(q[0],q[1])}X.stroke();
+const g=X.createRadialGradient(p.x,p.y,0,p.x,p.y,r);g.addColorStop(0,own?'#fff':'rgba(255,255,255,.7)');g.addColorStop(.25,own?'rgba(255,255,255,.75)':'rgba(255,255,255,.3)');g.addColorStop(1,'rgba(255,255,255,0)');
+X.fillStyle=g;X.beginPath();X.arc(p.x,p.y,r,0,7);X.fill();
+if(p.i===sel){X.strokeStyle='rgba(255,255,255,.8)';X.beginPath();X.arc(p.x,p.y,r+4,0,7);X.stroke()}});
+requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+function near(e){let best=24,hit=-1;pts.forEach(p=>{const d=Math.hypot(p.x-e.clientX,p.y-e.clientY);if(!p.hide&&d<best){best=d;hit=p.i}});return hit}
+S.addEventListener('mousemove',e=>{hover=near(e);S.style.cursor=hover<0?'default':'pointer';
+if(hover<0){tip.style.display='none';return}tip.textContent=IDEAS[hover].page;tip.style.display='block';tip.style.left=(e.clientX+14)+'px';tip.style.top=(e.clientY+14)+'px'});
+S.addEventListener('click',e=>{const i=near(e);if(i<0)return;sel=i;const d=IDEAS[i];
+meta.textContent=d.page+' · '+d.date+' · '+(d.kind==='owner'?'your words':"Claude's suggestion");text.textContent=d.text});
+if(!G)text.textContent='This browser cannot draw the black hole, but you can still tap the stars.';
+</script>
+</body>
+</html>
