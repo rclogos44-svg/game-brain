@@ -12,7 +12,7 @@ The owner asked for each rule below. The numbered steps are Claude's way of doin
 5. Make an original version. Copy no code, assets, characters, names, logos or level layouts.
 
 ## 2. See your own work
-(owner) Designs shouldn't be blobby; make them realistic and detailed.
+(owner) Claude makes designs with code and can't see them; fix that. Designs shouldn't be blobby.
 1. Collect reference pictures in `references/` or note their links.
 2. Render the design from several angles, and animations as a few frames.
 3. Compare against the references and the matching file in `checklists/`.
@@ -22,7 +22,7 @@ The owner asked for each rule below. The numbered steps are Claude's way of doin
 (owner) Be a harsh critic, and if it doesn't look good, fix it.
 1. Ask what a picky player would complain about: blobby shapes, missing detail, wrong proportions,
    floating parts, stiff or weird motion.
-2. Fix it and look again. Up to 3 rounds (suggestion: the limit saves plan usage; I can change it).
+2. Fix it and look again.
 3. Show me the best version, and say what still looks weak.
 4. "It runs" is not "it looks good".
 
@@ -36,8 +36,5 @@ The owner asked for each rule below. The numbered steps are Claude's way of doin
 5. Fix problems and test again.
 6. Report what passed, what's still broken, and what you couldn't test. Feel and fun are my call.
 
-## 5. Show options
-(suggestion) For looks and animation, show 2-3 versions and let me pick. Save my pick and why.
-
-## 6. Save what we learn
+## 5. Save what we learn
 (owner) Put my advice into the brain. See `CLAUDE.md` for how.

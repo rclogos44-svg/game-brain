@@ -10,8 +10,7 @@ This repo is the owner's second brain for their games. Read it before game work,
 
 ## While working
 - When two notes disagree, the newer date wins.
-- Lines marked `(owner)` are the owner's own words or decisions. Lines marked `(suggestion)` are Claude's ideas: useful, but the owner never agreed to them.
-- Never record your own guesses as the owner's opinions.
+- Only save what the owner actually said. Never add your own ideas or guesses to the brain unless the owner asks.
 
 ## After working: save to the brain
 When the owner gives advice, feedback, a like or a dislike about their games:

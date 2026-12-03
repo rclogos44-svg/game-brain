@@ -33,7 +33,7 @@ rebuild galaxy.html, and push.
 ## Add an idea
 Just tell Claude: "add this to my brain: ..." It saves it in your words with the date, rebuilds the galaxy and pushes.
 
-Lines look like `- 2026-12-02 (owner) ...` for your words and `- 2026-12-02 (suggestion) ...` for Claude's ideas. Only those dated lines become stars.
+Lines look like `- 2026-12-02 (owner) ...` for your words. Only those dated lines become stars.
 
 ## Rebuild the galaxy by hand
 ```
