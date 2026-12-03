@@ -15,4 +15,4 @@ Links: [[taste]] · [[rules]]
 - 2026-12-02 (owner) Keep my current bike (the Claude Engine's tube bike and rider was not taken).
 
 ## Playtest log
-_(nothing yet)_
+- 2026-12-03 (Claude) Slopestyle made easier after the owner found it too hard. Every landing is taller (4-10 m of clean slope), the hill steepens before Big Step, the drop decks are taller so a late pop still clears the knuckle, and the gap dirt no longer flickers (no ground sheet laid in gaps). The ghost rides it four ways (full pedal, 0.5 m back, 70% pedal, late pop) and lands every feature clean. Lesson: where you land on a drop sets your speed for the next jump; landing deep on a short landing costs about 6 km/h, so drops need long landings. Not yet tested by a human.
