@@ -24,14 +24,14 @@ My second brain for my games. Claude reads it before working on them, follows my
 ## My game brain
 Before designing or changing anything in this game, read the game-brain repo
 (rclogos44-svg/game-brain): CLAUDE.md, taste.md, rules.md and this game's page in games/.
-Follow its rules. When I give advice or feedback, save it there as its CLAUDE.md says,
+Follow its rules. Save anything meaningful I say about quality there, as its CLAUDE.md says,
 rebuild galaxy.html, and push.
 ```
 
 3. Check it worked: ask "what did you read from my brain?"
 
 ## Add an idea
-Just tell Claude: "add this to my brain: ..." It saves it in your words with the date, rebuilds the galaxy and pushes.
+Claude saves anything meaningful you say about quality on its own, in your words with the date, then tells you what it saved. You can also say "add this to my brain: ..." or "remove that".
 
 Lines look like `- 2026-12-02 (owner) ...` for your words. Only those dated lines become stars.
 

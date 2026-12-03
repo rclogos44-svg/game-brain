@@ -12,15 +12,25 @@ This repo is the owner's second brain for their games. Read it before game work,
 - When two notes disagree, the newer date wins.
 - Only save what the owner actually said. Never add your own ideas or guesses to the brain unless the owner asks.
 
-## After working: save to the brain
-When the owner gives advice, feedback, a like or a dislike about their games:
-1. Save it in their own words with the date, as `- YYYY-MM-DD (owner) ...`.
-   General taste goes in `taste.md`; game-specific advice goes on that game's page.
+## Save to the brain automatically
+Whenever the owner says something meaningful about the quality of their games, save it without being asked.
+That includes:
+- how things should look, move or feel ("too blobby", "more detail", "like Descenders")
+- what they like or hate, and why
+- how Claude should work (be a harsh critic, double-check, playtest, research)
+- feedback on something Claude made, good or bad
+- decisions about a game
+
+Skip small talk, one-off instructions for a single task, and anything not about the games.
+
+How to save:
+1. Write it in the owner's own words with the date, as `- YYYY-MM-DD (owner) ...`.
+   General quality and taste go in `taste.md`; game-specific ones go on that game's page.
 2. If it replaces an older opinion, edit the old line to say it was replaced, and link the date.
 3. Save approved or rejected screenshots in `examples/` with one line on why.
 4. Save new research in `study/` (copy `study/TEMPLATE.md`).
-5. Run `python3 tools/build_galaxy.py` so the idea shows as a new star.
-6. Commit and push, then tell the owner what you saved.
+5. Run `python3 tools/build_galaxy.py` so it shows as a new star.
+6. Commit and push, then tell the owner in one line what you saved. If they say it's wrong, fix or remove it.
 
 ## Keep it
 - Game material only. Nothing private or unrelated.
