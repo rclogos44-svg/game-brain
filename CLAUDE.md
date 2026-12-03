@@ -25,7 +25,11 @@ Skip small talk, one-off instructions for a single task, and anything not about 
 
 How to save:
 1. Write it in the owner's own words with the date, as `- YYYY-MM-DD (owner) ...`.
-   General quality and taste go in `taste.md`; game-specific ones go on that game's page.
+   - On that game's page in `games/`: the specific detail ("the berms are shaped wrong").
+   - In `taste.md`: the general lesson behind it, worded so it helps every game
+     ("shape things like their real-life versions"). Skip this if `taste.md` already says it.
+   The owner asked for this: lessons from one game must help all games, so a note like
+   "bike animations like Descenders" becomes "base animations on the best real examples".
 2. If it replaces an older opinion, edit the old line to say it was replaced, and link the date.
 3. Save approved or rejected screenshots in `examples/` with one line on why.
 4. Save new research in `study/` (copy `study/TEMPLATE.md`).

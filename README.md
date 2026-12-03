@@ -6,7 +6,7 @@ My second brain for my games. Claude reads it before working on them, follows my
 | File or folder | What it holds |
 |---|---|
 | `galaxy.html` | My ideas as stars orbiting a black hole. Download it and open it in a browser. |
-| `taste.md` | What I like and hate across all games |
+| `taste.md` | General lessons that apply to all my games |
 | `rules.md` | How Claude works: research, harsh critic, double-check and playtest |
 | `games/` | One page per game: biking game, Feather Hunter, fighting game, game engine |
 | `checklists/` | What a design must have before Claude shows it to me |
@@ -33,7 +33,7 @@ rebuild galaxy.html, and push.
 ## Add an idea
 Claude saves anything meaningful you say about quality on its own, in your words with the date, then tells you what it saved. You can also say "add this to my brain: ..." or "remove that".
 
-Lines look like `- 2026-12-02 (owner) ...` for your words. Only those dated lines become stars.
+Lines look like `- 2026-12-02 (owner) ...` for your words. Only the general lessons in `taste.md` become stars; game-specific notes stay on each game's page.
 
 ## Rebuild the galaxy by hand
 ```

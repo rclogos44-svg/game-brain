@@ -1,7 +1,8 @@
 """Rebuild galaxy.html (and index.html, the GitHub Pages copy) from the brain's notes.
 
 Every line shaped like `- YYYY-MM-DD (owner) text` or `- YYYY-MM-DD (suggestion) text`
-in taste.md, games/*.md and study/*.md becomes a star orbiting the black hole.
+in taste.md becomes a star orbiting the black hole. Only general lessons are stars;
+game-specific notes in games/ stay off the galaxy.
 
 Run from anywhere: python3 tools/build_galaxy.py
 """
@@ -14,10 +15,7 @@ LINE = re.compile(r"^\s*-\s+(\d{4}-\d{2}-\d{2})\s+\((owner|suggestion)\)\s+(.+?)
 
 
 def note_files():
-    files = [ROOT / "taste.md"]
-    for folder in ("games", "study"):
-        files += sorted(p for p in (ROOT / folder).glob("*.md") if p.name != "TEMPLATE.md")
-    return [f for f in files if f.exists()]
+    return [f for f in [ROOT / "taste.md"] if f.exists()]
 
 
 def page_title(path, lines):
