@@ -13,6 +13,12 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-02 (owner) Base animations on the best real examples of that movement, from real life or great games, and research them first.
 - 2026-12-03 (owner) No visual glitches: nothing flickering, clipping or out of place.
 
+## Menus and on-screen UI
+- 2026-12-03 (owner) Keep the UI simple and clean, with little clutter.
+- 2026-12-03 (owner) Use only a little color in the UI.
+- 2026-12-03 (owner) Use a clean, sharp font.
+- 2026-12-03 (owner) Keep text short. Don't fill the play area with words.
+
 ## Gameplay
 - 2026-12-03 (owner) Leave room for error. The player shouldn't need perfect inputs.
 - 2026-12-03 (owner) A small mistake shouldn't ruin the whole run. Let the player recover and keep going.
