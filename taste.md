@@ -12,6 +12,8 @@ Newest wins when two lines disagree. Only what I've said goes here.
 ## Working with me
 - 2026-12-02 (owner) Be a harsh critic, and if it doesn't look good, fix it.
 - 2026-12-02 (owner) Double-check all your work, make sure nothing is out of place, and playtest everything.
+- 2026-12-03 (owner) Playtesting is very important.
+- 2026-12-03 (owner) Do everything the way I like, with less usage.
 - 2026-12-02 (owner) Research real life and other games: read articles and look at still pictures.
 - 2026-12-02 (owner) I find screen recording tedious. Don't depend on me recording videos.
 - 2026-12-02 (owner) Put my advice into the brain.

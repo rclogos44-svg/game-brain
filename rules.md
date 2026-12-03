@@ -36,5 +36,16 @@ The owner asked for each rule below. The numbered steps are Claude's way of doin
 5. Fix problems and test again.
 6. Report what passed, what's still broken, and what you couldn't test. Feel and fun are my call.
 
+### Playtest everything, with less usage
+(owner, 2026-12-03) Playtesting is very important. Keep playtesting everything, but use less usage doing it.
+1. **Saved test scripts.** Write playtest scripts once and keep them in the game's repo
+   (e.g. `tests/playtest`). Run them with one command instead of rebuilding tests each time.
+2. **Short reports.** Scripts print only problems and a one-line pass/fail summary, not pages of logs.
+3. **Few, small screenshots.** Take a few small screenshots at key moments. Look closer only when
+   something looks off.
+4. **Tests grow from bugs.** When a bug is found, add a test for it so it can't come back.
+5. **Fix in batches.** Run all tests once, fix everything found, then rerun once.
+6. **Short replies.** Report results to me in a few lines.
+
 ## 5. Save what we learn
 (owner) Put my advice into the brain. See `CLAUDE.md` for how.
