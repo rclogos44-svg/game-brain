@@ -14,5 +14,4 @@ Newest wins when two lines disagree. Only what I've said goes here.
 - 2026-12-02 (owner) Double-check all your work, make sure nothing is out of place, and playtest everything.
 - 2026-12-02 (owner) Research real life and other games: read articles and look at still pictures.
 - 2026-12-02 (owner) I find screen recording tedious. Don't depend on me recording videos.
-- 2026-12-02 (owner) The Claude in Chrome extension is blocked for me.
 - 2026-12-02 (owner) Put my advice into the brain.
