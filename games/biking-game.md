@@ -8,6 +8,7 @@ Links: [[taste]] · [[rules]]
 
 - 2026-12-03 (owner) The slopestyle course is very hard. Make the landings larger but still smooth, so there's more room for error. I'm struggling to get enough speed to clear the second jump; a longer landing or a steeper run-up to the second jump might work.
 - 2026-12-03 (owner) The dirt on the ground in the gaps is glitching out.
+- 2026-12-03 (owner) Make the landings even longer. I'm still overshooting or undershooting jumps, and it makes me lose all speed, then I can't complete the line. Make it so even if I overshoot I can complete the line.
 
 ## Decisions
 - 2026-12-01 (owner) Make sure all the jumps are possible if you pedal from where you spawn from the teleport.

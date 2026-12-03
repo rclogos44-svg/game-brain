@@ -49,3 +49,10 @@ The owner asked for each rule below. The numbered steps are Claude's way of doin
 
 ## 5. Save what we learn
 (owner) Put my advice into the brain. See `CLAUDE.md` for how.
+
+## 6. Room for error
+(owner, 2026-12-03) The player shouldn't need to make perfect inputs. There should be some room for error in game features.
+1. Design every feature for a sloppy player, not a perfect one: too fast, too slow, a late input, a bit off line.
+2. A small mistake should cost a little (some speed, a rough landing), not the whole run.
+   Overshooting or undershooting a jump must still let you finish the line.
+3. Test with deliberately bad inputs (slow, fast, late, off line), not only the ideal ride, and report how much slack each feature has.
