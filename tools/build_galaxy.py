@@ -1,4 +1,4 @@
-"""Rebuild galaxy.html from the brain's notes.
+"""Rebuild galaxy.html (and index.html, the GitHub Pages copy) from the brain's notes.
 
 Every line shaped like `- YYYY-MM-DD (owner) text` or `- YYYY-MM-DD (suggestion) text`
 in taste.md, games/*.md and study/*.md becomes a star orbiting the black hole.
@@ -46,6 +46,7 @@ def main():
     data = json.dumps(ideas, ensure_ascii=False).replace("</", "<\\/")
     out = template.replace("/*IDEAS*/[]", data, 1)
     (ROOT / "galaxy.html").write_text(out, encoding="utf-8")
+    (ROOT / "index.html").write_text(out, encoding="utf-8")  # GitHub Pages home page
     print(f"galaxy.html rebuilt with {len(ideas)} ideas")
 
 
