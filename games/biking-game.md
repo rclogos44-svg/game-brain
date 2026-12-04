@@ -14,6 +14,7 @@ Links: [[taste]] · [[rules]]
 - 2026-12-01 (owner) Make sure all the jumps are possible if you pedal from where you spawn from the teleport.
 - 2026-12-02 (owner) Slopestyle: a large slopestyle line with big gaps and large berms, one line but huge jumps. The jumps are steep like the dirt jump track, with a good drop-in for the track. No rollers, just jumps. Some big wooden drops and some big wooden berms.
 - 2026-12-04 (owner) On the slopestyle line, make the landings linear: not curved anymore, just straight lines.
+- 2026-12-04 (owner) Chose fully straight landings with taller jumps (over mostly-straight with a curved bottom, or keeping the curves), knowing they are less forgiving when you land deep.
 - 2026-12-02 (owner) Keep my current bike (the Claude Engine's tube bike and rider was not taken).
 
 ## Playtest log
