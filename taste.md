@@ -21,14 +21,17 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-03 (owner) Use a clean, sharp font.
 - 2026-12-03 (owner) Keep text short. Don't fill the play area with words.
 - 2026-12-08 (owner) Don't list every key on screen. Show a simple, non-cluttered tip for a key only when it's needed (like when an item is equipped); other keys should be self-explanatory.
+- 2026-12-09 (owner) No box drawn around where something will go. The thing itself should react instead (the cooler should just open).
 
 ## Controls
-- 2026-12-09 (owner) Let the mouse move the camera directly; don't make me hold a button to look around.
+- 2026-12-09 (owner) ~~Let the mouse move the camera directly; don't make me hold a button to look around.~~ Replaced the same day, see the next line.
+- 2026-12-09 (owner) Put the controls back to holding right click to look around.
 
 ## Gameplay
 - 2026-12-03 (owner) Leave room for error. The player shouldn't need perfect inputs.
 - 2026-12-03 (owner) A small mistake shouldn't ruin the whole run. Let the player recover and keep going.
 - 2026-12-01 (owner) Everything must be possible from where the player starts.
+- 2026-12-09 (owner) Let me move things straight to where they go (drag a fish into the cooler) without first having to hold them.
 
 ## Working with me
 - 2026-12-02 (owner) Don't replace things I chose to keep unless I ask.
