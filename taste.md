@@ -12,12 +12,18 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-03 (owner) Shape things like their real-life versions. Look at real examples before building them, not just guesses.
 - 2026-12-02 (owner) Base animations on the best real examples of that movement, from real life or great games, and research them first.
 - 2026-12-03 (owner) No visual glitches: nothing flickering, clipping or out of place.
+- 2026-12-08 (owner) Nothing should look like it's floating. Far-away things should fade in a way that looks realistic but good.
+- 2026-12-09 (owner) Keep walkways clear: no bushes or other things standing where you walk.
 
 ## Menus and on-screen UI
 - 2026-12-03 (owner) Keep the UI simple and clean, with little clutter.
 - 2026-12-03 (owner) Use only a little color in the UI.
 - 2026-12-03 (owner) Use a clean, sharp font.
 - 2026-12-03 (owner) Keep text short. Don't fill the play area with words.
+- 2026-12-08 (owner) Don't list every key on screen. Show a simple, non-cluttered tip for a key only when it's needed (like when an item is equipped); other keys should be self-explanatory.
+
+## Controls
+- 2026-12-09 (owner) Let the mouse move the camera directly; don't make me hold a button to look around.
 
 ## Gameplay
 - 2026-12-03 (owner) Leave room for error. The player shouldn't need perfect inputs.
@@ -34,3 +40,5 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-02 (owner) I find screen recording tedious. Don't depend on me recording videos.
 - 2026-12-02 (owner) Put my advice into the brain.
 - 2026-12-03 (owner) Look at everything in the brain and make sure everything in the game agrees with the brain.
+- 2026-12-08 (owner) Read everything in the brain before making each new thing in a game.
+- 2026-12-09 (owner) After every update, push it to main and publish it so I can try it, without asking.
