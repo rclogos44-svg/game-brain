@@ -68,9 +68,14 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) Only about three baits. They're unlimited once you buy them (a one-time purchase) and they boost luck. You should be able to unequip them if you want to target less rare fish.
 - 2026-12-10 (owner) Only a few boats in the boat shop, and they should have the same vibe the game has in their look. So should everything in the new update.
 - 2026-12-08 (owner) We need more things to do in the game, like scaling the fish and cutting the fish or something.
+- 2026-12-10 (owner) Eventually I want to publish this game, but we need to add more actual gameplay. Help me make a storyline; don't add anything to the game yet.
+- 2026-12-10 (owner) My idea: rich people stealing rare endangered fish from the ocean and putting them in aquariums.
 
 ## Decisions
 - 2026-12-10 (owner) For the town and filleting update, use no Meshy models: build everything in the game's own style, in code.
+- 2026-12-10 (owner) Story: go with "Restore Brindlemouth" (rebuild the fading town), but make it a little quest based, and fit in my rich-people-stealing-rare-fish idea.
+  - Claude's draft of the story, quests and progression, not yet reviewed by the owner: https://claude.ai/artifact/3bvzYZgnKqhrZQo8yVpVWW
+    (a collector, working name Lord Ashcombe, pays poachers for rare fish; 4 acts, 22 quests; 5 protected fish become catch-and-release to a harbour pool; common fish stay catch, clean and sell).
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
