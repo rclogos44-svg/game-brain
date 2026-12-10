@@ -19,6 +19,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) The weird green thing by the rocks is all lagged out; remove it and replace it with normal background.
 - 2026-12-10 (owner) Give the town square more liveliness: a few NPCs and some little booths and stalls that don't sell anything.
 - 2026-12-10 (owner) The bigger cooler's hotbar picture has a weird texture; make it look the same as the one I hold in my hand.
+- 2026-12-10 (owner) Make the scales less prominent, they kinda look weird on the fish; and they aren't everywhere on the fish. Give more scales and make them look less weird.
 
 ## Controls
 - 2026-12-09 (owner) Instead of moving the camera around with right click, just let me move my mouse to look around.
@@ -30,6 +31,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) The cooler shouldn't drop when I take out the rod ashore; drop it with another key, shown with the [ ] style hint.
 - 2026-12-10 (owner) The guy really struggles getting over curbs; make it so he walks over curbs easily and can walk on angled slopes too.
 - 2026-12-10 (owner) The camera can't noclip into anything; right now it clips into buildings when I move it around.
+- 2026-12-10 (owner) When the scales were everywhere, it was hard to scale the red gurnard and the velvet moonfish: the scales were hard to click on, you had to perfectly click or they wouldn't get scaled.
 
 ## Gameplay
 - 2026-12-09 (owner) Make the fishing rod a slot in your inventory so it isn't always out.
@@ -48,6 +50,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) Add better scale textures on the fish with scales when they are on the cutting board; don't give them any scales when you catch them.
 - 2026-12-10 (owner) Make the scaling like the game Scale the Depths (research it), but don't do its parasites thing, just the scaling part.
 - 2026-12-10 (owner) Bug: when I bought a boat (the most expensive one) it got stuck with my other boat and I couldn't move it.
+- 2026-12-10 (owner) The door animation (tackle shop) is very bugged.
 
 ## On-screen UI
 - 2026-12-08 (owner) Take away all the words in the corner but keep the bars for hunger and thirst.
@@ -80,3 +83,4 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (Claude) Round 3 from the owner's playtest: the walker eases up and down kerbs and steps and slides along whatever blocks him (the quay kerb is now a real step; the granite steps by the jetty are a walkable slope); the camera sphere-casts against the land, buildings and shop door and pulls in front of them; the square's setts are curved rings that meet edge to edge (the old square ones overlapped); the green slabs beside the town are gone; the Fish House lettering sits on its board. The square has five booths (flowers, seaside rock, a puppet booth, fruit, whelks), four stallkeepers, three strollers round the fountain, a waving child and an old fisherman. A fish buyer in a striped apron stands at the fish house (E: sell fish and fillets). Tackle & Bait: E swings the door in and you walk through a lit doorway into a timber shop room; baits sit in a brass glass case and two coolers on a plinth; pointing lifts one, clicking shows a card (luck, price, Buy / Put on / Take off). Cooler hotbar pictures are now rendered in Godot from the real models. Playtest: 15 views, 89 checks (kerb, slope, camera against a wall, door, cards, buyer), all passed; published. Not yet seen by the owner.
 - 2026-12-10 (Claude) The octopus now lies flat on the board (belly down, head to the head end, arms gathered behind it) and its dotted lines cut like any fish; it used to float above the board with its arms in the air. Scales at the bench are overlapping rows of rounded scales (about 26 along any fish, a dark free edge, a little colour play), only on the body: fins and tail stay bare. Caught fish elsewhere show no scales. Playtest: 92 checks including laying and cutting an octopus, all passed; published. Not yet seen by the owner.
 - 2026-12-10 (Claude) Scaling reworked after Scale the Depths (scaling only, no parasites): scaly fish at the bench wear real scales, a small curved scale per spot in overlapping rows in the fish's own colours, head and fins bare. Dragging the knife flicks each scale off: it tumbles the way the blade went, lands on the board or the cobbles and fades, with a tick per scale; one firm stroke clears a band. A counter shows scales left; once most are off or after a pause, the stragglers pulse gold; the last couple flick off on their own (room for error), then on to the cuts. Also: a bought or switched boat now waits off the end of the jetty head, bow to sea, and a boat wedged against the jetty or a moored boat can always sail free. Research notes in study/scale-the-depths-scaling.md. Playtest 98 checks, all passed; published. Not yet seen by the owner.
+- 2026-12-10 (Claude) Round 6: the tackle shop door is smooth (he walks to the front, turns the short way, the door swings, he steps in; the camera no longer snaps into the doorway). Scales are now painted into the fish's skin: smaller (about 40 along a fish), softer edges, covering the whole body and fins, and each one still flicks off as its own chip. The knife judges scales by where they show on screen, along the whole drag with a generous reach, so raised parts like the gurnard's and moonfin's are as easy as flat ones. Playtest 97 checks, all passed; published as bellwater-3e234eb. Not yet seen by the owner.

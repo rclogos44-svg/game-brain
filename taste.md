@@ -55,3 +55,4 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-03 (owner) Look at everything in the brain and make sure everything in the game agrees with the brain.
 - 2026-12-08 (owner) Read everything in the brain before making each new thing in a game.
 - 2026-12-09 (owner) After every update, push it to main and publish it so I can try it, without asking.
+- 2026-12-10 (owner, from the scaling feedback) Hands-on actions must be forgiving to aim: if you have to click perfectly, it feels broken.
