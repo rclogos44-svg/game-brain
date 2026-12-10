@@ -14,6 +14,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-03 (owner) No visual glitches: nothing flickering, clipping or out of place.
 - 2026-12-08 (owner) Nothing should look like it's floating. Far-away things should fade in a way that looks realistic but good.
 - 2026-12-09 (owner) Keep walkways clear: no bushes or other things standing where you walk.
+- 2026-12-10 (owner) Everything new in a game should have the same vibe and look as what is already there.
 
 ## Menus and on-screen UI
 - 2026-12-03 (owner) Keep the UI simple and clean, with little clutter.
@@ -28,6 +29,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-09 (owner) Put the controls back to holding right click to look around.
 
 ## Gameplay
+- 2026-12-10 (owner) Hands-on actions (like scaling a fish by dragging the mouse) should be very satisfying.
 - 2026-12-03 (owner) Leave room for error. The player shouldn't need perfect inputs.
 - 2026-12-03 (owner) A small mistake shouldn't ruin the whole run. Let the player recover and keep going.
 - 2026-12-01 (owner) Everything must be possible from where the player starts.
