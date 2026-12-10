@@ -14,6 +14,11 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 
 - 2026-12-10 (owner) Give the town more depth: a circle of the same buildings with a fountain in the middle.
 - 2026-12-10 (owner) Make the fish more scattered instead of in packs, deeper underwater with varying depth.
+- 2026-12-10 (owner) The paving texture in the town square is bugged out (overlapping, flickering tiles).
+- 2026-12-10 (owner) The FISH HOUSE sign text is floating off its board.
+- 2026-12-10 (owner) The weird green thing by the rocks is all lagged out; remove it and replace it with normal background.
+- 2026-12-10 (owner) Give the town square more liveliness: a few NPCs and some little booths and stalls that don't sell anything.
+- 2026-12-10 (owner) The bigger cooler's hotbar picture has a weird texture; make it look the same as the one I hold in my hand.
 
 ## Controls
 - 2026-12-09 (owner) Instead of moving the camera around with right click, just let me move my mouse to look around.
@@ -23,6 +28,8 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) Tell me where I can dock with just an [E] cue near my inventory; same for the cooler.
 - 2026-12-10 (owner) Near both my cooler and my boat, E should only pick up the cooler, not board.
 - 2026-12-10 (owner) The cooler shouldn't drop when I take out the rod ashore; drop it with another key, shown with the [ ] style hint.
+- 2026-12-10 (owner) The guy really struggles getting over curbs; make it so he walks over curbs easily and can walk on angled slopes too.
+- 2026-12-10 (owner) The camera can't noclip into anything; right now it clips into buildings when I move it around.
 
 ## Gameplay
 - 2026-12-09 (owner) Make the fishing rod a slot in your inventory so it isn't always out.
@@ -34,6 +41,9 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) I should be able to dock my boat anywhere on the town dock.
 - 2026-12-10 (owner) The bobber must not go through my boat: no fishing into your own boat.
 - 2026-12-10 (owner) Bug: invisible walls stopped my boat on the way to town and kept me out of the town.
+- 2026-12-10 (owner) You can enter the shop building: E plays a door animation and a super quick animation of your character walking in.
+- 2026-12-10 (owner) In the shop you can see the baits in cases or on shelves; clicking one tells you its stats and price, and you can buy it.
+- 2026-12-10 (owner) Add an NPC at the fish house that buys the fillets.
 
 ## On-screen UI
 - 2026-12-08 (owner) Take away all the words in the corner but keep the bars for hunger and thirst.
@@ -63,3 +73,4 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-09 (Claude) Back to holding right click to look around (a short right click still eats or drinks, now only with bread or water in hand). A click on a loose fish puts it straight in the cooler; a loose fish can also be dragged in without going to your hand. No box any more: the lid opens when the fish is over the cooler, and a fish let go elsewhere slides back. Ashore, catches drop on the ground beside you where the camera sees them. Click the cooler to open it: the camera leans over it, the fish lie on ice inside, one of each kind, and a click takes one out to your hand. Playtest: 13 views, 45 control checks, walkway check, all passed; web build checked in Chromium (right-drag turns, no pointer lock, no context menu, cooler opens and shuts, no errors). Published to main and the site. Not yet seen by the owner.
 - 2026-12-10 (Claude) Brindlemouth, a pastel seaside town with slate roofs, is on the mainland north-east (not by the wharf), with a stone quay and a large T-shaped timber jetty. Shops: Tackle & Bait (Ragworm 40, Squid strip 150, Glow spinner 400: bought once, unlimited, raise rare odds; B with the rod changes or removes the bait; Tin-lined cooler 24 fish, Ice chest 40), the Boatyard (Puffin 30% faster 320, Kittiwake 65% faster 850; spare boats lie at the jetty) and the Fish house bench: pick a fish from the cooler, drag the knife to scrape the scales (flecks, rasp sound, done at 85%), then cut along dotted white lines into 2 or 3 portions; scaled sells x1.35, filleted x1.9. Twelve new fish, each its own model: thornback ray, conger, spotted catshark, red gurnard, john dory, cod, monkfish, banded sea snake, octopus, blue shark, hammerhead, ocean sunfish. The reel bar narrows with the fight (sprat 56 deg, hammerhead 22 deg). Cooler now holds 12 to start. Guesses: prices, town name, shop layout. Playtest: 15 views, 71 control checks, walkway check, all passed; web build checked in Chromium locally. Published. Not yet seen by the owner.
 - 2026-12-10 (Claude) Fixed the owner's town playtest: the sailable sea now reaches the town (it stopped at x 64, the invisible wall); boats tie up anywhere along the town jetty; a small E keycap beside the hotbar shows when E does something (dock, board, cooler, shops, doors); Q keycap over the cooler slot sets it down ashore (the rod no longer drops it); E picks up a nearby cooler before boarding; barrels moved out of the way; a lane under an arch leads to a round square of ten houses with a two-tier fountain, lamps, benches and flower tubs (the hills behind were lowered and their pines cleared); fish swim alone in loose loops 1 to 3.6 m deep; the float can't land in your boat or a moored one. Playtest: 15 views, 79 checks (sailing route to every side of the jetty, docking anywhere, walking into the square), all passed; published. Not yet seen by the owner.
+- 2026-12-10 (Claude) Round 3 from the owner's playtest: the walker eases up and down kerbs and steps and slides along whatever blocks him (the quay kerb is now a real step; the granite steps by the jetty are a walkable slope); the camera sphere-casts against the land, buildings and shop door and pulls in front of them; the square's setts are curved rings that meet edge to edge (the old square ones overlapped); the green slabs beside the town are gone; the Fish House lettering sits on its board. The square has five booths (flowers, seaside rock, a puppet booth, fruit, whelks), four stallkeepers, three strollers round the fountain, a waving child and an old fisherman. A fish buyer in a striped apron stands at the fish house (E: sell fish and fillets). Tackle & Bait: E swings the door in and you walk through a lit doorway into a timber shop room; baits sit in a brass glass case and two coolers on a plinth; pointing lifts one, clicking shows a card (luck, price, Buy / Put on / Take off). Cooler hotbar pictures are now rendered in Godot from the real models. Playtest: 15 views, 89 checks (kerb, slope, camera against a wall, door, cards, buyer), all passed; published. Not yet seen by the owner.

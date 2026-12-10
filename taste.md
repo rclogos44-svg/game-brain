@@ -15,6 +15,8 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-08 (owner) Nothing should look like it's floating. Far-away things should fade in a way that looks realistic but good.
 - 2026-12-09 (owner) Keep walkways clear: no bushes or other things standing where you walk.
 - 2026-12-10 (owner) Everything new in a game should have the same vibe and look as what is already there.
+- 2026-12-10 (owner) The camera must never go inside anything (buildings, hills); it should stop in front of them.
+- 2026-12-10 (owner) Towns and places should feel lively: a few people about and little details like booths and stalls, even ones you can't use.
 
 ## Menus and on-screen UI
 - 2026-12-03 (owner) Keep the UI simple and clean, with little clutter.
@@ -33,6 +35,8 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 ## Gameplay
 - 2026-12-10 (owner) Hands-on actions (like scaling a fish by dragging the mouse) should be very satisfying.
 - 2026-12-03 (owner) Leave room for error. The player shouldn't need perfect inputs.
+- 2026-12-10 (owner) Moving around should be easy: walk over curbs and up angled slopes without getting stuck.
+- 2026-12-10 (owner) Let me walk into buildings, with a quick animation of the door and the character going in, and see the things for sale there to click on.
 - 2026-12-03 (owner) A small mistake shouldn't ruin the whole run. Let the player recover and keep going.
 - 2026-12-01 (owner) Everything must be possible from where the player starts.
 - 2026-12-09 (owner) Let me move things straight to where they go (drag a fish into the cooler) without first having to hold them.
