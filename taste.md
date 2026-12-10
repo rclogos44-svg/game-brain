@@ -42,6 +42,8 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-03 (owner) A small mistake shouldn't ruin the whole run. Let the player recover and keep going.
 - 2026-12-01 (owner) Everything must be possible from where the player starts.
 - 2026-12-10 (owner) A game needs actual gameplay to be ready to publish: a storyline with quests, not just mechanics to play with.
+- 2026-12-10 (owner) Rare things should stay worth having: the player should be able to use or sell what they catch, not see it once and lose it.
+- 2026-12-10 (owner) A story shouldn't be hypocritical: the hero shouldn't end up doing the same thing the villain is stopped for.
 - 2026-12-09 (owner) Let me move things straight to where they go (drag a fish into the cooler) without first having to hold them.
 
 ## Working with me

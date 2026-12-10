@@ -75,7 +75,11 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) For the town and filleting update, use no Meshy models: build everything in the game's own style, in code.
 - 2026-12-10 (owner) Story: go with "Restore Brindlemouth" (rebuild the fading town), but make it a little quest based, and fit in my rich-people-stealing-rare-fish idea.
   - Claude's draft of the story, quests and progression, not yet reviewed by the owner: https://claude.ai/artifact/3bvzYZgnKqhrZQo8yVpVWW
-    (a collector, working name Lord Ashcombe, pays poachers for rare fish; 4 acts, 22 quests; 5 protected fish become catch-and-release to a harbour pool; common fish stay catch, clean and sell).
+    (a collector, working name Lord Ashcombe, pays poachers for rare fish; 4 acts, 23 quests; common and rare fish sell; 3 endangered fish recover in your public rescue aquarium and are released).
+- 2026-12-10 (owner) You should be able to sell every fish; it would be weird to have super rare fish you see once and never again.
+- 2026-12-10 (owner) But wouldn't it be hypocritical, because the person we are trying to stop also has an aquarium? I kinda like the personal aquarium thing, it sounds cool; fit it into the story without being hypocritical.
+- 2026-12-10 (owner) You should also be able to sell rare fish for a lot of money.
+  - Agreed with Claude after this: rare fish sell for a lot; only a few endangered fish in the plot are protected; your aquarium is public and its endangered fish go home once well (Ashcombe's is private and stolen); released fish can be caught again; after the story, endangered fish sell in small numbers.
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
