@@ -36,6 +36,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-10 (owner) Hands-on actions (like scaling a fish by dragging the mouse) should be very satisfying.
 - 2026-12-03 (owner) Leave room for error. The player shouldn't need perfect inputs.
 - 2026-12-10 (owner) Moving around should be easy: walk over curbs and up angled slopes without getting stuck.
+- 2026-12-10 (owner) Every item must work with every action: if something can be cut, it has to lie properly on the board and be cuttable.
 - 2026-12-10 (owner) Let me walk into buildings, with a quick animation of the door and the character going in, and see the things for sale there to click on.
 - 2026-12-03 (owner) A small mistake shouldn't ruin the whole run. Let the player recover and keep going.
 - 2026-12-01 (owner) Everything must be possible from where the player starts.
