@@ -25,8 +25,10 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-09 (owner) No box drawn around where something will go. The thing itself should react instead (the cooler should just open).
 
 ## Controls
+- 2026-12-10 (owner) Show a small [key] cue near the inventory when a key does something there (like docking or setting down the cooler).
 - 2026-12-09 (owner) ~~Let the mouse move the camera directly; don't make me hold a button to look around.~~ Replaced the same day, see the next line.
 - 2026-12-09 (owner) Put the controls back to holding right click to look around.
+- 2026-12-10 (owner) Don't make actions happen on their own as a side effect of another (the cooler dropping when the rod comes out); give them their own key.
 
 ## Gameplay
 - 2026-12-10 (owner) Hands-on actions (like scaling a fish by dragging the mouse) should be very satisfying.
