@@ -1,0 +1,52 @@
+# Fishing game (Bellwater Cove)
+
+Links: [[taste]] · [[rules]]
+
+Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
+
+## Looks
+- 2026-12-08 (owner) Make the sea fade to the horizon.
+  - 2026-12-08 (owner) By fade I meant the water just loses texture, because I don't want the hill to just be floating.
+- 2026-12-08 (owner) Right now the water appears to be rising. Make the hill go down; it should fade. Do something that looks realistic but good and leaves nothing floating.
+
+- 2026-12-09 (owner) Make the render distance a little longer.
+- 2026-12-09 (owner) There are bushes in the walkway where they shouldn't be; remove them.
+
+## Controls
+- 2026-12-09 (owner) Instead of moving the camera around with right click, just let me move my mouse to look around.
+- 2026-12-09 (owner) Make it so I can still pick up the fish even though moving the mouse moves the camera.
+- 2026-12-09 (owner) Actually, put the controls back to where you have to right click to look around. (Replaces mouse look above.)
+
+## Gameplay
+- 2026-12-09 (owner) Make the fishing rod a slot in your inventory so it isn't always out.
+- 2026-12-09 (owner) When you leave the boat you grab the cooler and it goes into an inventory slot. When fishing off the boat,
+  taking out the rod drops the cooler on the ground, so fish caught on the shore go in your cooler, not onto the boat.
+- 2026-12-09 (owner) When you click on a fish, instead of it going into your inventory it goes into your cooler. When you place your cooler down you can open it and grab the fish out of it. You should just be able to drag the fish into the cooler without it being in your hand.
+- 2026-12-09 (owner) There shouldn't be a box thingy when you are about to put the fish into the cooler; the cooler should just open.
+
+## On-screen UI
+- 2026-12-08 (owner) Take away all the words in the corner but keep the bars for hunger and thirst.
+- 2026-12-08 (owner) Instead of F Eat and G Drink in the corner, when you equip the water just put a simple, non-cluttered tip that tells you what key to press. All the other keys should be self-explanatory.
+
+## Ideas
+- 2026-12-10 (owner) Add a place where you can scale and cut fish: a town on the mainland, not by the merchant and my house, with a large dock to put boats and stuff.
+  - In the town you can buy better coolers, better boats and better baits with your money, as well as scale fish and cut fish.
+  - The fish gets scaled with a knife: you drag your mouse while left clicking to descale it. It should be very satisfying.
+  - After scaling, you fillet it with a knife and cut it into large portions, shown with a dotted white line that shows where to cut.
+  - Scaled and filleted fish should sell for more money.
+  - The town should be like a British seaside town that isn't modern (kind of medieval, but not medieval), with a few shops and a large dock.
+- 2026-12-10 (owner) Add way more fish, each with a unique, different model. Add sharks, sea snakes and cool stuff.
+- 2026-12-10 (owner) Bigger/rarer fish should have a smaller bar, making them harder to catch.
+- 2026-12-10 (owner) Only about three baits. They're unlimited once you buy them (a one-time purchase) and they boost luck. You should be able to unequip them if you want to target less rare fish.
+- 2026-12-10 (owner) Only a few boats in the boat shop, and they should have the same vibe the game has in their look. So should everything in the new update.
+- 2026-12-08 (owner) We need more things to do in the game, like scaling the fish and cutting the fish or something.
+
+## Decisions
+_(nothing yet)_
+
+## Playtest log
+- 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
+- 2026-12-09 (Claude) The mouse now turns the camera without a button: the pointer locks on Play, frees for the journal, Esc frees it and a click takes it back ("Click to look around" shows meanwhile). A click casts where the camera faces; press and move with a fish in hand still drags it to the cooler; right click still eats or drinks. Haze starts at 75 m instead of 45 m and thins more slowly; far water keeps its swell to about 135 m. `tools/playtest/run.sh` now also scripts the controls (24 checks) and passed; the web build was checked in Chromium (lock, journal, Esc, click back, turning, an outside release). Not yet seen by the owner.
+- 2026-12-09 (Claude) Rod and cooler are hotbar items. The rod shows only in hand; with it away, the first Space or click takes it out and the next casts. Stepping ashore you carry the cooler; taking the rod out sets it down beside you on level ground; shore catches come to hand and drag into it; E picks it up; boarding puts it back on the skiff (even if left elsewhere). Eleven rim bushes and shrubs on the wharf and Lantern Point ramps and the wharf's stone paths were removed from the island model; the playtest now fails if any return. Playtest: 13 views, 38 control checks, walkway check, all passed; web build checked in Chromium. Published to main and the site. Not yet seen by the owner.
+- 2026-12-09 (Claude) While the mouse looks around, a click near the skiff picks up a loose deck fish (longest-waiting first) before any cast; holding a fish, press and move still drags it to the cooler. Playtest 40/40 checks passed; published. Not yet seen by the owner.
+- 2026-12-09 (Claude) Back to holding right click to look around (a short right click still eats or drinks, now only with bread or water in hand). A click on a loose fish puts it straight in the cooler; a loose fish can also be dragged in without going to your hand. No box any more: the lid opens when the fish is over the cooler, and a fish let go elsewhere slides back. Ashore, catches drop on the ground beside you where the camera sees them. Click the cooler to open it: the camera leans over it, the fish lie on ice inside, one of each kind, and a click takes one out to your hand. Playtest: 13 views, 45 control checks, walkway check, all passed; web build checked in Chromium (right-drag turns, no pointer lock, no context menu, cooler opens and shuts, no errors). Published to main and the site. Not yet seen by the owner.

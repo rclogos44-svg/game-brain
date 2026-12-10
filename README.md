@@ -8,7 +8,7 @@ My second brain for my games. Claude reads it before working on them, follows my
 | `galaxy.html` | My ideas as stars orbiting a black hole. Download it and open it in a browser. |
 | `taste.md` | General lessons that apply to all my games |
 | `rules.md` | How Claude works: research, harsh critic, double-check and playtest |
-| `games/` | One page per game: biking game, skiing game, Feather Hunter, fighting game, game engine |
+| `games/` | One page per game: biking game, skiing game, fishing game, Feather Hunter, fighting game, game engine |
 | `checklists/` | What a design must have before Claude shows it to me |
 | `study/` | Research notes on real life and other games |
 | `references/` | Pictures of the level of detail I want |
