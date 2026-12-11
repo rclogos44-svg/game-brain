@@ -81,6 +81,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) You should also be able to sell rare fish for a lot of money.
   - ~~Agreed with Claude after this: rare fish sell for a lot; only a few endangered fish in the plot are protected; your aquarium is public and its endangered fish go home once well (Ashcombe's is private and stolen); released fish can be caught again; after the story, endangered fish sell in small numbers.~~ Replaced 2026-12-11, see the next line.
 - 2026-12-11 (owner) All the fish should be able to be caught and sold, but the bad guy has super rare fish that you can't catch until after you beat the game, and after you beat the game you have to release the super rare ones.
+- 2026-12-11 (owner) The lure, boat and cooler progression is super fast. Make it slower but with more content; we could use the lighthouse and the other empty island for places to do stuff.
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
