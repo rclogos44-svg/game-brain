@@ -45,7 +45,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-10 (owner) Rare things should stay worth having: the player should be able to use or sell what they catch, not see it once and lose it.
 - 2026-12-10 (owner) A story shouldn't be hypocritical: the hero shouldn't end up doing the same thing the villain is stopped for.
 - 2026-12-11 (owner) Upgrades shouldn't come too fast: make progression slower but fill it with more content, using places already in the world.
-- 2026-12-11 (owner, from the rods and giant squid ask) Give gear a real progression, and lock the hardest, biggest catches behind the best gear, with a fight that is super hard.
+- 2026-12-11 (owner, from the rods and giant squid ask) Give gear a real progression. The hardest, biggest catches should be possible with any gear, just very difficult without the best (replaces locking them behind the best gear, same day).
 - 2026-12-09 (owner) Let me move things straight to where they go (drag a fish into the cooler) without first having to hold them.
 
 ## Working with me
