@@ -111,6 +111,9 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) The cooler system is cool, but I want bigger fish, and I'm not sure where the fish should go after you catch them.
 - 2026-12-12 (owner) I don't like the release and the tying fish on the boat. You catch the fish, it despawns and gets put into your cooler automatically. You just carry your cooler around in an inventory slot; you can't look in it or open it.
 - 2026-12-12 (owner) Inventory: your cooler, a rod, a map and a backpack button. In the backpack you can see your fish and your lures, switch lures, and open the fish journal.
+- 2026-12-12 (owner) No mounting fish, just the aquarium. The aquarium should be huge, to fit your sharks.
+- 2026-12-12 (owner) The fish should be relatively bigger than last game; the starter fish should still be small.
+- 2026-12-12 (owner) The reeling mini game should stay the same.
   - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
 
 ## Playtest log
