@@ -109,6 +109,8 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) No matter what level you are, you should be able to access each island, just not the quests for lures.
 - 2026-12-12 (owner) A boat shop with the boats on display; once you buy one, an animation plays of a truck towing your boat into the water, then you can drive it.
 - 2026-12-12 (owner) The cooler system is cool, but I want bigger fish, and I'm not sure where the fish should go after you catch them.
+- 2026-12-12 (owner) I don't like the release and the tying fish on the boat. You catch the fish, it despawns and gets put into your cooler automatically. You just carry your cooler around in an inventory slot; you can't look in it or open it.
+- 2026-12-12 (owner) Inventory: your cooler, a rod, a map and a backpack button. In the backpack you can see your fish and your lures, switch lures, and open the fish journal.
   - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
 
 ## Playtest log

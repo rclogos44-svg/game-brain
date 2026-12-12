@@ -51,6 +51,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-12 (owner, from the fishing game) Relaxing games should stay calm: a gentle story, not tons of grinding.
 - 2026-12-12 (owner) Give a game its own unique core mechanic instead of the usual one (like hand-tied lures you mix yourself).
 - 2026-12-12 (owner) Let the player build up and decorate their own home as they progress.
+- 2026-12-12 (owner) Automate fiddly busywork (a caught fish goes into the cooler by itself) and keep the inventory to a few clear slots.
 - 2026-12-09 (owner) Let me move things straight to where they go (drag a fish into the cooler) without first having to hold them.
 
 ## Working with me
