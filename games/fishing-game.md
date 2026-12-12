@@ -19,7 +19,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) The weird green thing by the rocks is all lagged out; remove it and replace it with normal background.
 - 2026-12-10 (owner) Give the town square more liveliness: a few NPCs and some little booths and stalls that don't sell anything.
 - 2026-12-10 (owner) The bigger cooler's hotbar picture has a weird texture; make it look the same as the one I hold in my hand.
-- 2026-12-12 (owner) Expand the seaside town and just make it more like Italian and have more detail (replaces the British seaside look of 2026-12-10).
+- 2026-12-12 (owner) Expand the seaside town and just make it more like Italian and have more detail (replaces the British seaside look of 2026-12-10). (Replaced later 2026-12-12: remove the town.)
 - 2026-12-12 (owner) On one side of the stone road next to the boat, the road is kinda just floating and you can see the inside of it.
 - 2026-12-12 (owner) The door of the bait shop is still glitching, like a texture glitch (after the animation fix of 2026-12-10).
 - 2026-12-12 (owner) Update the walking animation.
@@ -96,8 +96,8 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
   - ~~Agreed with Claude after this: rare fish sell for a lot; only a few endangered fish in the plot are protected; your aquarium is public and its endangered fish go home once well (Ashcombe's is private and stolen); released fish can be caught again; after the story, endangered fish sell in small numbers.~~ Replaced 2026-12-11, see the next line.
 - 2026-12-11 (owner) All the fish should be able to be caught and sold, but the bad guy has super rare fish that you can't catch until after you beat the game, and after you beat the game you have to release the super rare ones.
 - 2026-12-11 (owner) The lure, boat and cooler progression is super fast. Make it slower but with more content; we could use the lighthouse and the other empty island for places to do stuff.
-- 2026-12-12 (owner) This game is turning too much into Fisch; take a different turn. It should be a relaxing fishing game with a calm story, not tons of grinding.
-  - Claude reworked the story draft to match: gentle chapters, small favours as quests, gear opened by chapter instead of by grinding, the lighthouse and Pine Key as calm places.
+- 2026-12-12 (owner) Remove the town and just start with an island surrounded by water.
+  - Claude reworked the story draft (link above) to match the calm direction and island-only setting: gentle chapters of small favours, gear opened by chapter, shops on the home wharf, no food or water bars. Island layout not yet confirmed by the owner.
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
