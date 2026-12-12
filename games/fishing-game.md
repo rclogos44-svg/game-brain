@@ -59,8 +59,12 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-11 (owner) Add rods and rod progression. Also add giant squids and stuff that can only be caught by super hard rods (only-with-hard-rods replaced later the same day, see the next line) (like OG Fisch with the colossal squid), and a giant tuna or something that has a super small meter and is super hard to catch.
 - 2026-12-11 (owner) Make it so you can catch the squid and the tuna with any rod; it is just very difficult.
 
+- 2026-12-12 (owner) Add jumping and a better walking animation, and take out the water and food bars.
+- 2026-12-12 (owner) ~~New rods should be on the new islands, unlocked by quests that include catching mutated fish (gold, silver, big, small, giant; kinda rare but common enough that rods aren't super hard to get; rods buff mutation odds).~~ Dropped the same day, see the next line.
+- 2026-12-12 (owner) I feel like this game is turning too much into Fisch; I think we should take a different turn.
+
 ## On-screen UI
-- 2026-12-08 (owner) Take away all the words in the corner but keep the bars for hunger and thirst.
+- 2026-12-08 (owner) Take away all the words in the corner but keep the bars for hunger and thirst. (Bars replaced 2026-12-12: take them out.)
 - 2026-12-08 (owner) Instead of F Eat and G Drink in the corner, when you equip the water just put a simple, non-cluttered tip that tells you what key to press. All the other keys should be self-explanatory.
 
 ## Ideas
