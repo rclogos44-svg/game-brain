@@ -16,6 +16,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-09 (owner) Keep walkways clear: no bushes or other things standing where you walk.
 - 2026-12-10 (owner) Everything new in a game should have the same vibe and look as what is already there.
 - 2026-12-10 (owner) The camera must never go inside anything (buildings, hills); it should stop in front of them.
+- 2026-12-12 (owner, from the islands ask) Every place needs a purpose and good detail: no empty filler places.
 - 2026-12-10 (owner) Towns and places should feel lively: a few people about and little details like booths and stalls, even ones you can't use.
 
 ## Menus and on-screen UI
