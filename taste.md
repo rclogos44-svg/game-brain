@@ -46,9 +46,13 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-10 (owner) Rare things should stay worth having: the player should be able to use or sell what they catch, not see it once and lose it.
 - 2026-12-10 (owner) A story shouldn't be hypocritical: the hero shouldn't end up doing the same thing the villain is stopped for.
 - 2026-12-11 (owner) Upgrades shouldn't come too fast: make progression slower but fill it with more content, using places already in the world.
+- 2026-12-12 (owner, from the lure charms) Keep the most powerful items for later levels; handed out early they're overpowered.
 - 2026-12-11 (owner, from the rods and giant squid ask) Give gear a real progression. The hardest, biggest catches should be possible with any gear, just very difficult without the best (replaces locking them behind the best gear, same day).
 - 2026-12-12 (owner, from "turning too much into Fisch") A game should keep its own identity, not slide into a copy of another popular game.
 - 2026-12-12 (owner, from the fishing game) Relaxing games should stay calm: a gentle story, not tons of grinding.
+- 2026-12-12 (owner) Give a game its own unique core mechanic instead of the usual one (like hand-tied lures you mix yourself).
+- 2026-12-12 (owner) Let the player build up and decorate their own home as they progress.
+- 2026-12-12 (owner) Automate fiddly busywork (a caught fish goes into the cooler by itself) and keep the inventory to a few clear slots.
 - 2026-12-09 (owner) Let me move things straight to where they go (drag a fish into the cooler) without first having to hold them.
 
 ## Working with me

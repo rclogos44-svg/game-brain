@@ -19,7 +19,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-10 (owner) The weird green thing by the rocks is all lagged out; remove it and replace it with normal background.
 - 2026-12-10 (owner) Give the town square more liveliness: a few NPCs and some little booths and stalls that don't sell anything.
 - 2026-12-10 (owner) The bigger cooler's hotbar picture has a weird texture; make it look the same as the one I hold in my hand.
-- 2026-12-12 (owner) Expand the seaside town and just make it more like Italian and have more detail (replaces the British seaside look of 2026-12-10).
+- 2026-12-12 (owner) Expand the seaside town and just make it more like Italian and have more detail (replaces the British seaside look of 2026-12-10). (Replaced later 2026-12-12: remove the town.)
 - 2026-12-12 (owner) On one side of the stone road next to the boat, the road is kinda just floating and you can see the inside of it.
 - 2026-12-12 (owner) The door of the bait shop is still glitching, like a texture glitch (after the animation fix of 2026-12-10).
 - 2026-12-12 (owner) Update the walking animation.
@@ -89,7 +89,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 
 ## Decisions
 - 2026-12-10 (owner) For the town and filleting update, use no Meshy models: build everything in the game's own style, in code.
-- 2026-12-10 (owner) Story: go with "Restore Brindlemouth" (rebuild the fading town), but make it a little quest based, and fit in my rich-people-stealing-rare-fish idea.
+- 2026-12-10 (owner) (Replaced 2026-12-12: no story, just gameplay.) Story: go with "Restore Brindlemouth" (rebuild the fading town), but make it a little quest based, and fit in my rich-people-stealing-rare-fish idea.
   - Claude's draft of the story, quests and progression, not yet reviewed by the owner: https://claude.ai/artifact/3bvzYZgnKqhrZQo8yVpVWW
     (a collector, working name Lord Ashcombe, pays poachers for rare fish; 4 acts, 23 quests; common and rare fish sell; Ashcombe's super rare fish are catchable only after the ending, and only to release).
 - 2026-12-10 (owner) You should be able to sell every fish; it would be weird to have super rare fish you see once and never again.
@@ -98,6 +98,30 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
   - ~~Agreed with Claude after this: rare fish sell for a lot; only a few endangered fish in the plot are protected; your aquarium is public and its endangered fish go home once well (Ashcombe's is private and stolen); released fish can be caught again; after the story, endangered fish sell in small numbers.~~ Replaced 2026-12-11, see the next line.
 - 2026-12-11 (owner) All the fish should be able to be caught and sold, but the bad guy has super rare fish that you can't catch until after you beat the game, and after you beat the game you have to release the super rare ones.
 - 2026-12-11 (owner) The lure, boat and cooler progression is super fast. Make it slower but with more content; we could use the lighthouse and the other empty island for places to do stuff.
+- 2026-12-12 (owner) Remove the town and just start with an island surrounded by water.
+  - Claude reworked the story draft (link above) to match the calm direction and island-only setting: gentle chapters of small favours, gear opened by chapter, shops on the home wharf, no food or water bars. Island layout not yet confirmed by the owner.
+- 2026-12-12 (owner) I kinda want to restart most of the mechanics. I want a calm indie type fishing game with unique fishing mechanics. I also want to keep the scaling and cutting.
+- 2026-12-12 (owner) I like the fish journal and the hand-tied lures mechanic. You should be able to mix lures to create new lures that let you catch better fish, which fills up your journal.
+- 2026-12-12 (owner) The starting island should be pretty big with lots of detail.
+- 2026-12-12 (owner) You should build up your shack as you progress: decorate it and expand it, with a personal aquarium in your basement where you can put prized fish.
+- 2026-12-12 (owner) You should be able to cook and give people food, and if you give NPCs food they could give you a quest for lure materials.
+- 2026-12-12 (owner) No story this time, just gameplay. There should be sub islands that have new fish and new lure materials, and a level system that correlates to what level you are at. (Asked whether third or first person is better; not decided.)
+- 2026-12-12 (owner) If third person, the camera should be closer to the fisher.
+- 2026-12-12 (owner) The shops were a cool part of the game: add shops like pet shops, clothing shops and lure shops (basic lures there; the better lures through quests). You should be able to enter the shops, with the same feel inside as the original ones; same with the shack.
+- 2026-12-12 (owner) No matter what level you are, you should be able to access each island, just not the quests for lures.
+- 2026-12-12 (owner) A boat shop with the boats on display; once you buy one, an animation plays of a truck towing your boat into the water, then you can drive it.
+- 2026-12-12 (owner) The cooler system is cool, but I want bigger fish, and I'm not sure where the fish should go after you catch them.
+- 2026-12-12 (owner) I don't like the release and the tying fish on the boat. You catch the fish, it despawns and gets put into your cooler automatically. You just carry your cooler around in an inventory slot; you can't look in it or open it.
+- 2026-12-12 (owner) Inventory: your cooler, a rod, a map and a backpack button. In the backpack you can see your fish and your lures, switch lures, and open the fish journal.
+- 2026-12-12 (owner) No mounting fish, just the aquarium. The aquarium should be huge, to fit your sharks.
+- 2026-12-12 (owner) The fish should be relatively bigger than last game; the starter fish should still be small.
+- 2026-12-12 (owner) The reeling mini game should stay the same.
+- 2026-12-12 (owner) Lures are three factors: the first slot is the lure, which determines meter size (bigger fish decrease the meter size); the second slot is the colour, which increases luck; the third slot is special, for multipliers, like a clover for 2x luck, or a gold coin for luck and a bigger meter. The meter size should be a named stat (name not decided). (Named 2026-12-12, see below.)
+- 2026-12-12 (owner) The meter-size stat should be called grip. You shouldn't get any special charms for a while; they shouldn't be given out at low level because they would be too OP.
+  - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
+- 2026-12-12 (owner) I think it should be called Grip (the meter size stat).
+- 2026-12-12 (owner) You shouldn't get any special charms for a while; they shouldn't be given out at low level because they would be too OP.
+- 2026-12-12 (owner) Start making the game: just make the starter island and all the components first.
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
