@@ -87,7 +87,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 
 ## Decisions
 - 2026-12-10 (owner) For the town and filleting update, use no Meshy models: build everything in the game's own style, in code.
-- 2026-12-10 (owner) Story: go with "Restore Brindlemouth" (rebuild the fading town), but make it a little quest based, and fit in my rich-people-stealing-rare-fish idea.
+- 2026-12-10 (owner) (Replaced 2026-12-12: no story, just gameplay.) Story: go with "Restore Brindlemouth" (rebuild the fading town), but make it a little quest based, and fit in my rich-people-stealing-rare-fish idea.
   - Claude's draft of the story, quests and progression, not yet reviewed by the owner: https://claude.ai/artifact/3bvzYZgnKqhrZQo8yVpVWW
     (a collector, working name Lord Ashcombe, pays poachers for rare fish; 4 acts, 23 quests; common and rare fish sell; Ashcombe's super rare fish are catchable only after the ending, and only to release).
 - 2026-12-10 (owner) You should be able to sell every fish; it would be weird to have super rare fish you see once and never again.
@@ -103,6 +103,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) The starting island should be pretty big with lots of detail.
 - 2026-12-12 (owner) You should build up your shack as you progress: decorate it and expand it, with a personal aquarium in your basement where you can put prized fish.
 - 2026-12-12 (owner) You should be able to cook and give people food, and if you give NPCs food they could give you a quest for lure materials.
+- 2026-12-12 (owner) No story this time, just gameplay. There should be sub islands that have new fish and new lure materials, and a level system that correlates to what level you are at. (Asked whether third or first person is better; not decided.)
   - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
 
 ## Playtest log
