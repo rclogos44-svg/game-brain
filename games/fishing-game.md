@@ -102,6 +102,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) I like the fish journal and the hand-tied lures mechanic. You should be able to mix lures to create new lures that let you catch better fish, which fills up your journal.
 - 2026-12-12 (owner) The starting island should be pretty big with lots of detail.
 - 2026-12-12 (owner) You should build up your shack as you progress: decorate it and expand it, with a personal aquarium in your basement where you can put prized fish.
+- 2026-12-12 (owner) You should be able to cook and give people food, and if you give NPCs food they could give you a quest for lure materials.
   - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
 
 ## Playtest log
