@@ -115,6 +115,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) The fish should be relatively bigger than last game; the starter fish should still be small.
 - 2026-12-12 (owner) The reeling mini game should stay the same.
 - 2026-12-12 (owner) Lures are three factors: the first slot is the lure, which determines meter size (bigger fish decrease the meter size); the second slot is the colour, which increases luck; the third slot is special, for multipliers, like a clover for 2x luck, or a gold coin for luck and a bigger meter. The meter size should be a named stat (name not decided).
+- 2026-12-12 (owner) The meter-size stat should be called grip. You shouldn't get any special charms for a while; they shouldn't be given out at low level because they would be too OP.
   - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
 
 ## Playtest log
