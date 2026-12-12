@@ -114,9 +114,12 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) No mounting fish, just the aquarium. The aquarium should be huge, to fit your sharks.
 - 2026-12-12 (owner) The fish should be relatively bigger than last game; the starter fish should still be small.
 - 2026-12-12 (owner) The reeling mini game should stay the same.
-- 2026-12-12 (owner) Lures are three factors: the first slot is the lure, which determines meter size (bigger fish decrease the meter size); the second slot is the colour, which increases luck; the third slot is special, for multipliers, like a clover for 2x luck, or a gold coin for luck and a bigger meter. The meter size should be a named stat (name not decided).
+- 2026-12-12 (owner) Lures are three factors: the first slot is the lure, which determines meter size (bigger fish decrease the meter size); the second slot is the colour, which increases luck; the third slot is special, for multipliers, like a clover for 2x luck, or a gold coin for luck and a bigger meter. The meter size should be a named stat (name not decided). (Named 2026-12-12, see below.)
 - 2026-12-12 (owner) The meter-size stat should be called grip. You shouldn't get any special charms for a while; they shouldn't be given out at low level because they would be too OP.
   - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
+- 2026-12-12 (owner) I think it should be called Grip (the meter size stat).
+- 2026-12-12 (owner) You shouldn't get any special charms for a while; they shouldn't be given out at low level because they would be too OP.
+- 2026-12-12 (owner) Start making the game: just make the starter island and all the components first.
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
