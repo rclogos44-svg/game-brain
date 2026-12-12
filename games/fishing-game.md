@@ -62,6 +62,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) Add jumping and a better walking animation, and take out the water and food bars.
 - 2026-12-12 (owner) ~~New rods should be on the new islands, unlocked by quests that include catching mutated fish (gold, silver, big, small, giant; kinda rare but common enough that rods aren't super hard to get; rods buff mutation odds).~~ Dropped the same day, see the next line.
 - 2026-12-12 (owner) I feel like this game is turning too much into Fisch; I think we should take a different turn.
+- 2026-12-12 (owner) It should be a relaxing fishing game with a calm story, not tons of grinding.
 
 ## On-screen UI
 - 2026-12-08 (owner) Take away all the words in the corner but keep the bars for hunger and thirst. (Bars replaced 2026-12-12: take them out.)
