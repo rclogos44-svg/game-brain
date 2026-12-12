@@ -98,6 +98,11 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-11 (owner) The lure, boat and cooler progression is super fast. Make it slower but with more content; we could use the lighthouse and the other empty island for places to do stuff.
 - 2026-12-12 (owner) Remove the town and just start with an island surrounded by water.
   - Claude reworked the story draft (link above) to match the calm direction and island-only setting: gentle chapters of small favours, gear opened by chapter, shops on the home wharf, no food or water bars. Island layout not yet confirmed by the owner.
+- 2026-12-12 (owner) I kinda want to restart most of the mechanics. I want a calm indie type fishing game with unique fishing mechanics. I also want to keep the scaling and cutting.
+- 2026-12-12 (owner) I like the fish journal and the hand-tied lures mechanic. You should be able to mix lures to create new lures that let you catch better fish, which fills up your journal.
+- 2026-12-12 (owner) The starting island should be pretty big with lots of detail.
+- 2026-12-12 (owner) You should build up your shack as you progress: decorate it and expand it, with a personal aquarium in your basement where you can put prized fish.
+  - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
