@@ -104,6 +104,11 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-12 (owner) You should build up your shack as you progress: decorate it and expand it, with a personal aquarium in your basement where you can put prized fish.
 - 2026-12-12 (owner) You should be able to cook and give people food, and if you give NPCs food they could give you a quest for lure materials.
 - 2026-12-12 (owner) No story this time, just gameplay. There should be sub islands that have new fish and new lure materials, and a level system that correlates to what level you are at. (Asked whether third or first person is better; not decided.)
+- 2026-12-12 (owner) If third person, the camera should be closer to the fisher.
+- 2026-12-12 (owner) The shops were a cool part of the game: add shops like pet shops, clothing shops and lure shops (basic lures there; the better lures through quests). You should be able to enter the shops, with the same feel inside as the original ones; same with the shack.
+- 2026-12-12 (owner) No matter what level you are, you should be able to access each island, just not the quests for lures.
+- 2026-12-12 (owner) A boat shop with the boats on display; once you buy one, an animation plays of a truck towing your boat into the water, then you can drive it.
+- 2026-12-12 (owner) The cooler system is cool, but I want bigger fish, and I'm not sure where the fish should go after you catch them.
   - Claude turned the story doc (link above) into a plan for this new game. Not yet reviewed by the owner.
 
 ## Playtest log
