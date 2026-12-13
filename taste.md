@@ -71,3 +71,4 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-13 (owner, from the starter island) Paths and trails must lead somewhere; one that "just starts out of nowhere" looks wrong.
 - 2026-12-13 (owner, from the starter island) Keep roads and walkways clear of random props.
 - 2026-12-13 (owner, from the starter island) Label the stores and places so you can tell what's what.
+- 2026-12-13 (owner) Labels in the world should be decorative signs that match the game's theme, not plain floating text.
