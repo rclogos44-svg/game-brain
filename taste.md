@@ -74,3 +74,6 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-13 (owner, from the starter island) Keep roads and walkways clear of random props.
 - 2026-12-13 (owner, from the starter island) Label the stores and places so you can tell what's what.
 - 2026-12-13 (owner) Labels in the world should be decorative signs that match the game's theme, not plain floating text.
+- 2026-12-13 (owner) A toggle should be the only thing that switches its mode: moving normally (even a full joystick) just walks, and only the Sprint button turns running on and off.
+- 2026-12-13 (owner) Things you make (cooked fish) belong in your inventory, drawn so they look different from the raw version.
+- 2026-12-13 (owner) Messy outdoor jobs like grilling go outside the house, not inside it.
