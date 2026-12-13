@@ -12,6 +12,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-03 (owner) Shape things like their real-life versions. Look at real examples before building them, not just guesses.
 - 2026-12-02 (owner) Base animations on the best real examples of that movement, from real life or great games, and research them first.
 - 2026-12-03 (owner) No visual glitches: nothing flickering, clipping or out of place.
+- 2026-12-13 (owner) Water should make sense: a river flows downhill from its source (the hilltop pond) to the sea, and paths lead all the way to where they go. When a glitch shows up in one place, fix it for everything.
 - 2026-12-08 (owner) Nothing should look like it's floating. Far-away things should fade in a way that looks realistic but good.
 - 2026-12-09 (owner) Keep walkways clear: no bushes or other things standing where you walk.
 - 2026-12-10 (owner) Everything new in a game should have the same vibe and look as what is already there.
@@ -32,6 +33,7 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-09 (owner) ~~Let the mouse move the camera directly; don't make me hold a button to look around.~~ Replaced the same day, see the next line.
 - 2026-12-09 (owner) Put the controls back to holding right click to look around.
 - 2026-12-10 (owner) Don't make actions happen on their own as a side effect of another (the cooler dropping when the rod comes out); give them their own key.
+- 2026-12-13 (owner) Every move needs a clear way to do it on a phone too (asked for sprint when running was only a hidden full stick push), and don't put away what the player is holding by itself (the rod vanishing after a catch).
 
 ## Gameplay
 - 2026-12-10 (owner) Hands-on actions (like scaling a fish by dragging the mouse) should be very satisfying.
