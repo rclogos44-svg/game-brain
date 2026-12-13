@@ -135,6 +135,7 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-13 (owner) Take away the gap by the slipway: make the ramp connect to the land, not just float. Take away the cart-looking thing (a boat on a stand) between the two green boat shop doors.
 - 2026-12-13 (owner) After the slipway change there was a large gap: fill the gap with land.
 - 2026-12-13 (owner) The land clearly wasn't on both sides of the slipway: fill in the gap with land so the truck can drive the boat into the water. Make the sprint faster.
+- 2026-12-13 (owner) Make sprint toggleable.
 
 ## Playtest log
 - 2026-12-08 (Claude) Far water now loses its texture with distance (glints first, then swell) and brightens toward the horizon; a plain outer sea runs to the horizon so far headlands stand in water; land and sea share one distance haze from 45 m out, so a far hill pales with the water around it. The hill floating on a beige haze band (see examples) is gone. Checked with `tools/playtest/run.sh` in the game repo: day, dusk, night, low and high camera, near an island, journal preview and cabin all render with no errors. Not yet seen by the owner.
@@ -160,3 +161,4 @@ Repo: rclogos44-svg/gpt-fishing-game. A harbor fishing game (Godot, web build).
 - 2026-12-13 (Claude) The slipway now runs out on a spit of land: the ground either side rises to the ramp's edge until the ramp goes under the water. The boat shop doorway is clear (only a hanging lantern inside). Playtest 96 checks passed; published as bellwater-17467c5. Not yet seen by the owner.
 - 2026-12-13 (Claude) Land now fills the inlet between the boardwalk's east end and the slipway, so the shore is continuous up to the ramp. Playtest 96 checks passed; published as bellwater-c202d9d. Not yet seen by the owner.
 - 2026-12-13 (Claude) The yard between the boat shop and the slipway head is now solid level ground (the coast used to cut in, so the truck drove over water), with grass on both sides of the ramp until it goes under; sprint is 5.8 m/s (was 3.9). Playtest 96 checks passed; published as bellwater-f3db14b. Not yet seen by the owner.
+- 2026-12-13 (Claude) Sprint is a toggle everywhere: tap Shift or the touch Sprint button to run, tap again to walk; the touch button turns gold and reads "Sprint: ON" while on. Playtest 98 checks passed; published as bellwater-1c4ff68. Not yet seen by the owner.
