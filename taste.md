@@ -68,3 +68,6 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-08 (owner) Read everything in the brain before making each new thing in a game.
 - 2026-12-09 (owner) After every update, push it to main and publish it so I can try it, without asking.
 - 2026-12-10 (owner, from the scaling feedback) Hands-on actions must be forgiving to aim: if you have to click perfectly, it feels broken.
+- 2026-12-13 (owner, from the starter island) Paths and trails must lead somewhere; one that "just starts out of nowhere" looks wrong.
+- 2026-12-13 (owner, from the starter island) Keep roads and walkways clear of random props.
+- 2026-12-13 (owner, from the starter island) Label the stores and places so you can tell what's what.
