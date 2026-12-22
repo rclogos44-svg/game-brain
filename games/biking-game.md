@@ -9,6 +9,11 @@ Links: [[taste]] · [[rules]]
 - 2026-12-03 (owner) The slopestyle course is very hard. Make the landings larger but still smooth, so there's more room for error. I'm struggling to get enough speed to clear the second jump; a longer landing or a steeper run-up to the second jump might work.
 - 2026-12-03 (owner) The dirt on the ground in the gaps is glitching out.
 - 2026-12-03 (owner) Make the landings even longer. I'm still overshooting or undershooting jumps, and it makes me lose all speed, then I can't complete the line. Make it so even if I overshoot I can complete the line.
+- 2026-12-22 (owner) Make the flat (straight) landings work, or add an assist that homes you to the landings. Make it very not drastic and very unnoticeable so the game still feels realistic.
+- 2026-12-22 (owner) In the air, when not doing tricks, you can't spin at normal speed: it should be much slower. But when you hit a jump and immediately rotate, you should spin at normal speed.
+- 2026-12-22 (owner) If you land sideways off a jump or break traction, you slide like a drift, like Descenders.
+- 2026-12-22 (owner) On mobile, movement should be controlled by a joystick, same with flips: one joystick controls moving and flipping.
+- 2026-12-22 (owner) Add pumping that is similar to real life.
 
 ## Decisions
 - 2026-12-01 (owner) Make sure all the jumps are possible if you pedal from where you spawn from the teleport.

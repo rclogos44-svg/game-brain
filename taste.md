@@ -44,6 +44,10 @@ apply to every game. Game-specific details stay on each game's page in `games/`.
 - 2026-12-10 (owner) Let me walk into buildings, with a quick animation of the door and the character going in, and see the things for sale there to click on.
 - 2026-12-03 (owner) A small mistake shouldn't ruin the whole run. Let the player recover and keep going.
 - 2026-12-01 (owner) Everything must be possible from where the player starts.
+- 2026-12-22 (owner, from the landing assist) Helping assists must be very subtle and unnoticeable, so the game still feels realistic.
+- 2026-12-22 (owner, from air spin) Moves should be driven by real technique: what you do at takeoff decides how much you can rotate in the air.
+- 2026-12-22 (owner, from sideways landings) A sloppy move should end in a recoverable slide or skid, not an instant crash.
+- 2026-12-22 (owner, from mobile controls) On mobile, keep controls simple: one joystick can drive both moving and tricks.
 - 2026-12-10 (owner) A game needs actual gameplay to be ready to publish: a storyline with quests, not just mechanics to play with.
 - 2026-12-10 (owner) Rare things should stay worth having: the player should be able to use or sell what they catch, not see it once and lose it.
 - 2026-12-10 (owner) A story shouldn't be hypocritical: the hero shouldn't end up doing the same thing the villain is stopped for.
